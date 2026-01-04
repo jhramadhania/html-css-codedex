@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<head>
+  <title>Restoran Melati</title>
+  <style>
+    /* General Reset */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* Body */
+    body {
+        background-color: #fdfdfd;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+        background-color: #8b0000;
+        color: #fff;
+        padding: 15px 30px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    header img {
+        border-radius: 5px;
+    }
+
+    header h1 {
+        font-size: 1.8rem;
+        margin-left: 15px;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+    }
+
+    nav a {
+        text-decoration: none;
+        color: #fff;
+        font-weight: bold;
+        transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+    color: #ffd700;
+    }
+
+    /* Main Content */
+    main {
+        padding: 30px;
+    }
+
+    /* Section Titles */
+    h2 {
+        margin-bottom: 20px;
+        color: #8b0000;
+        border-bottom: 2px solid #8b0000;
+        display: inline-block;
+        padding-bottom: 5px;
+    }
+
+    /* Menu Cards */
+    .card-menu {
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        padding: 15px;
+        margin-bottom: 20px;
+        width: 250px;
+        text-align: center;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        display: inline-block;
+        vertical-align: top;
+        margin-right: 20px;
+        transition: transform 0.3s ease;
+    }
+
+    .card-menu:hover {
+        transform: scale(1.05);
+    }
+
+    .card-menu img {
+        border-radius: 8px;
+        margin-bottom: 10px;
+    }
+
+    .card-menu h3 {
+        color: #444;
+        margin-bottom: 10px;
+    }
+
+    .card-menu p {
+        font-size: 0.95rem;
+        color: #555;
+    }
+
+    /* Order Form */
+    form {
+        background: #fff;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        padding: 20px;
+        max-width: 600px;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    form label {
+        font-weight: bold;
+        color: #333;
+    }
+
+    form input[type="number"],
+    form textarea {
+        margin-top: 5px;
+        margin-bottom: 10px;
+        padding: 8px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        width: 100%;
+    }
+
+    form input[type="checkbox"],
+    form input[type="radio"] {
+        margin-right: 5px;
+    }
+
+    form input[type="submit"] {
+        background-color: #8b0000;
+        color: #fff;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: background 0.3s ease;
+    }
+
+    form input[type="submit"]:hover {
+        background-color: #a52a2a;
+    }
+
+    /* Footer */
+    footer {
+        background-color: #8b0000;
+        color: #fff;
+        text-align: center;
+        padding: 15px;
+        margin-top: 30px;
+    }
+
+    footer p {
+        font-size: 0.9rem;
+    }
+
+  </style>
+</head>
+
+<body>
+  <header>
+    <img id="header-img" width="100" height="50" src="https://i.pinimg.com/736x/cb/78/05/cb7805f1eae48f85b6beec99e8f44bfc.jpg" alt="jazmine flower">
+    <h1>Restoran Melati</h1>
+    <nav>
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#order-form">Order Form</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2 id="menu">Menu</h2><br>
+      <article class="card-menu">
+        <img width="200" height="150" alt="nasi pecel" src="https://i.pinimg.com/1200x/eb/ce/e0/ebcee0cede9ca74c768e53f615971f48.jpg">
+        <h3>Nasi Pecel</h3>
+        <p>Steamed rice with blanched vegetables, spicy peanut sauce, and crackers for a crunchy finish.<br><b>Rp 15.000</b></p>
+      </article>
+      <article class="card-menu">
+        <img width="200" height="150" alt="nasi uduk" src="https://i.pinimg.com/1200x/23/ed/d0/23edd0b146ffc32ab856ea9c1d1fcf94.jpg">
+        <h3>Nasi Uduk</h3>
+        <p>Fragrant coconut rice served with sambal, fried shallots, and simple sides for a comforting bite.<br><b>Rp 12.000</b></p>
+      </article>
+      <article class="card-menu">
+        <img width="200" height="150" alt="nasi kuning" src="https://i.pinimg.com/1200x/3d/f7/81/3df78151b37f3a4f958a14a46f0aa357.jpg">
+        <h3>Nasi Kuning</h3>
+        <p>Turmeric-infused rice with a savory aroma, paired with sambal and a light topping of serundeng.<br><b>Rp 13.000</b></p>
+      </article>
+      <article class="card-menu">
+        <img width="150" height="160" alt="es teh" src="https://i.pinimg.com/736x/78/1e/9d/781e9df1612ff62845fcd9c4b8e3b8e6.jpg">
+        <h3>Teh Hangat/Es</h3>
+        <p>Fresh-brewed black tea; choose hot or iced for a clean, classic sip.<br><b>Rp 5.000</b></p>
+      </article>
+      <article class="card-menu">
+        <img width="150" height="160" alt="es jeruk" src="https://i.pinimg.com/736x/63/d4/77/63d47760286f35cb0df54c4e464a029b.jpg">
+        <h3>Jeruk Hangat/Es</h3>
+        <p>Zesty orange drink made from fresh citrus; bright, tangy, and refreshing.<br><b>Rp 7.000</b></p>
+      </article>
+      <article class="card-menu">
+        <img width="150" height="160" alt="air mineral" src="https://i.pinimg.com/736x/b4/df/0a/b4df0a9cf53da422003ecaeb5c5d8022.jpg">
+        <h3>Air Mineral</h3>
+        <p>Refreshing bottled mineral water, perfect for quenching your thirst anytime.<br><b>Rp 4.000</bb></p>
+      </article>
+    </section>
+    <br><hr style="width: 95%;"/>
+    <section>
+      <h2 id="order-form">Place Your Order</h2>
+      <form>
+        <label for="nasi_pecel">Nasi Pecel: </label><input type="number" min="0" required><br><br>
+        <label for="nasi_kuning">Nasi Kuning: </label><input type="number" min="0" required><br><br>
+        <label for="nasi_uduk">Nasi Uduk: </label><input type="number" min="0" required><br><br>
+        <label for="teh">Teh: </label><br>
+          <input type="checkbox">Hangat: <input type="number" min="0" required><br>
+          <input type="checkbox">Es: <input type="number" min="0" required><br><br>
+        <label for="jeruk">Jeruk: </label><br>
+          <input type="checkbox">Hangat: <input type="number" min="0" required><br>
+          <input type="checkbox">Es: <input type="number" min="0" required><br><br>
+        <label for="air_mineral">Air Mineral: </label><input type="number" min="0" required><br><br>
+        <label for="request">Additional Requests:</label><br>
+          <textarea rows="7" cols="50" placeholder="Notes"></textarea><br><br>
+        <label for="payment-method">Payment Method: </label><br>
+          <input type="radio" name="payment" required>QRIS<br>
+          <input type="radio" name="payment" required>Cash<br><br><br>
+        <input type="submit" value="Go To Checkout">
+      </form>  
+    </section>
+  </main>
+  <br><br><br>
+  <footer>
+    <p>Made with love by @ramadhaniawy</p>
+  </footer>
+</body>
